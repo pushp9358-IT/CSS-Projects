@@ -1,0 +1,245 @@
+body {
+    padding :0;
+    margin: 0;
+    font-family: sans-serif;
+    color:#fff;
+    overflow: hidden;
+    background-color: #000;
+}
+.main {
+    display: flex;
+    height: 100vh;
+}
+.sidenav {
+    background-color: #000;
+    width: 340px;
+    border-radius: 1rem;
+    background-color: #121212;
+    margin-right: 0.3rem;
+}
+.nav {
+display: flex;
+flex-direction: column;
+background-color: #222629;
+border-radius: 0.45rem;
+padding: 0.8rem;
+margin: 10px;
+
+   
+}
+.nav-option a {
+color: #fff;
+text-decoration: none;
+font-weight: 700;
+margin-left: 0.5rem;
+opacity: 0.7;
+}
+.nav-option a:hover {
+    opacity: 1;
+}
+
+
+.nav-option i {
+    height: 2rem;
+    width: 1rem;
+
+
+}
+.library img {
+    margin-left: 1rem;
+}
+.library {
+cursor: pointer;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.library a {
+opacity: 1;
+}
+.library-icons {
+    display: flex;
+
+}
+.library-icons i {
+    margin: 0.4rem;
+    opacity: 0.7;
+}
+.library-icons i:hover {
+    opacity: 1;
+}
+.playlist {
+ background-color: #222629;
+border-radius: 0.45rem;
+margin: 10px; 
+padding: 0.8rem; 
+}
+.playlist h4 {
+margin-top: 0.3rem;
+}
+.playlist p {
+margin-top: 0;
+font-weight: 500;
+}
+.playlist-btn {
+    border: none;
+    border-radius: 1rem;
+    padding: 0.5rem 0.7rem 0.5rem 0.7rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+.playlist-btndark {
+    border: none;
+    border-radius: 1rem;
+    padding: 0.5rem 0.7rem 0.5rem 0.7rem;
+    font-weight: 700;
+    cursor: pointer;
+    background-color: #000;
+    color: #fff;
+}
+.maincontent {
+    background-color: #000;
+    flex: 1;
+    overflow: auto;
+    border-radius: 1rem;
+    padding: 0 0.5rem 0 0.5rem;
+   
+}
+.top-nav {
+    position: sticky;
+    top: 0;
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0 1rem 0;
+    background-color: #121212;
+    z-index: 1;
+}
+.card-container {
+    display: flex;
+    border: 0px solid #fff;
+    flex-wrap: wrap;
+   
+
+}
+.cardbox {
+    width: 180px;
+    text-align: center;
+    background-color: #232323;
+    border-radius: 0.5rem;
+    padding:  0.5rem ;
+    margin-left: 0.8rem;
+    margin-top: 0.8rem;
+   
+    
+    
+}
+.cardbox img {
+    border-radius: 0.5rem;
+    width: 100%;
+}
+
+.card-title {
+    font-weight: 600;
+}
+.card-desc {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+.footer {
+    height: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0px solid green;
+}
+.line {
+    width: 90%;
+    height: 50px;
+    border-top: 1px solid #fff;
+    opacity: 0.4;
+    top:0;
+}
+.music-player {
+    background-color: #232323;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 72px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.album {
+    width: 25%;
+    display: flex;
+    border: 0px solid #fff; 
+}
+.album-title {
+    text-align: center;
+    justify-content: center;
+    border:0px solid red;
+    margin-right: 2rem;
+    margin-left: 2rem;
+    
+}
+.album-title  p {
+    font-weight: 600;
+    border:0px solid red
+    
+}
+.album-title span {
+    font-size: 1rem;
+}
+.album-icon {
+    height: 1rem;
+    border: 1px;
+    margin-top: 1.5rem;
+}
+
+
+.player {
+    border:0px solid green;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+}
+.player-control {
+    display: flex;
+    padding: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    
+}
+.player-control img {
+    height: 1rem;
+    width: 1rem;
+    margin-right: 1.5rem;
+    opacity: 0.7;
+    cursor: pointer;
+}
+.player-control img:hover {
+    opacity: 1;
+}
+.playback-bar {
+    display: flex;
+    border: 0px solid #fff;
+    margin-left: 2rem;
+     align-items: center;
+    justify-content: center;
+   
+}
+
+.progress-bar {
+    border: 0px solid #fff;
+    width:60%;
+   
+
+    
+}
+.control {
+    width: 25%;
+    
+}
